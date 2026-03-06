@@ -1,28 +1,44 @@
-#dodger {
-  background-color: white;
-  height: 20px;
-  position: absolute;
-  width: 40px;
-}
-
+/* Game container */
 #game {
-  background-color: #111;
-  height: 400px;
-  margin: 0 auto;
-  overflow: hidden;
-  position: relative;
-  text-align: center;
   width: 400px;
-}
-
-#start {
-  color: white;
-  font-size: 4rem;
+  height: 400px;
+  background-color: #add8e6; /* Lyseblå baggrund */
   position: relative;
-  text-decoration: none;
-  top: 4rem;
+  overflow: hidden;
+  margin: 0 auto;
+  text-align: center;
 }
 
+/* Spilleboks / dodger */
+#dodger {
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  bottom: 180px;  /* Start i midten */
+  left: 180px;    /* Start i midten */
+  background-color: pink;  /* Dodger er nu pink */
+  border-radius: 5px;      /* Valgfrit: rundede hjørner */
+}
+
+/* Coin / objekt man kan fange */
+#coin {
+  width: 20px;
+  height: 20px;
+  background-color: yellow;
+  border-radius: 50%;
+  position: absolute;
+}
+
+/* Score display */
+#score {
+  color: black;
+  font-size: 1.5rem;
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Valgfri rock styling (kan bruges hvis du laver flere obstacles) */
 .rock {
   width: 20px;
   height: 20px;

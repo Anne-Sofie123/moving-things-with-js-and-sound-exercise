@@ -7,10 +7,32 @@
   <title>Rock Dodger! (Beta)</title>
   <link rel="stylesheet" type="text/css" href="index.css">
 </head>
+
 <body>
+
+  <!-- Game container -->
   <div id="game">
-    <div id="dodger" style="bottom: 0px; left: 180px;"></div>
+    <!-- Pacman/dodger -->
+    <div id="dodger" style="bottom: 180px; left: 180px;"></div>
+    <!-- Coin/object man kan fange -->
+    <div id="coin"></div>
   </div>
+
+  <!-- Score display -->
+  <div id="score">Score: 0</div>
+
+  <!-- Movement lyd -->
+  <audio id="movementSound">
+    <source src="movement_sound.m4a" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- Game over lyd -->
+  <audio id="gameoverSound">
+    <source src="gameover_sound.m4a" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
   <script type="text/javascript" src="index.js"></script>
 </body>
 </html>
